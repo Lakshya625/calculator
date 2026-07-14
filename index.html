@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <p id = "cal">Calculator</p>
+    
+    <div id ="type"><i class="fa-solid fa-bars"></i>  Standered</div>
+    <div id="area"></div>
+    <div id="calculator">
+        <div class="adj" id = "line-1">
+            <button type="button" class="option" id ="add" value = "+"><i class="fa-solid fa-plus"></i></button>
+            <button type="button" class="option" id ="sub" value = "-"><i class="fa-solid fa-minus"></i></button>
+            <button type="button" class="option" id ="div" value = "/"><i class="fa-solid fa-divide"></i></button>
+            <button type="button" class="option" id ="mul" value = "*"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="adj" id = "line-2">
+            <button type="button" class="option" id ="clear-all" value = "CE">CE</button>
+            <button type="button" class="option" id ="square" value = "^">^</button>
+            <button type="button" class="option" id ="square-root" value = "sqrt"><i class="fa-solid fa-square-root-variable"></i></button>
+            <button type="button" class="option" id ="clear-last" value = "back"><i class="fa-solid fa-delete-left"></i></button>
+        </div>
+        <div class="adj" id = "line-3">
+            <button type="button" class="option" id ="one" value = "1">1</button>
+            <button type="button" class="option" id ="two" value = "2">2</button>
+            <button type="button" class="option" id ="three" value = "3">3</button>
+            <button type="button" class="option" id ="four" value = "4">4</button>
+        </div>
+        <div class="adj" id = "line-4">
+            <button type="button" class="option" id ="five" value = "5">5</button>
+            <button type="button" class="option" id ="six" value = "6">6</button>
+            <button type="button" class="option" id ="seven" value = "7">7</button>
+            <button type="button" class="option" id ="eight" value = "8">8</button>
+        </div>
+        <div class="adj" id = "line-5">
+            <button type="button" class="option" id ="plus-minus"><i class="fa-solid fa-plus-minus"></i></button>
+            <button type="button" class="option" id ="nine" value = "9">9</button>
+            <button type="button" class="option" id ="zero" value = "0">0</button>
+            <button type="button" class="option" id ="point" value = ".">.</button>
+        </div>
+        <div class="adj" id = "line-6">
+            <button type="button" class="option" id ="inverse" value = "inverse">1/x</button>
+            <button type="button" class="option" id ="remainder">
+                <p>find remainder when divided by </p>
+            </button>
+            <button type="button" class="option" id ="equal"><i class="fa-solid fa-equals" value = "equal"></i></button>
+        </div>
+    </div>
+    <script src="working.js"></script>
+</body>
+</html>
